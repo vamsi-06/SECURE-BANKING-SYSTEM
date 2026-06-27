@@ -23,25 +23,6 @@ banking_system/
 └── banking.db           # Auto-created on first run
 ```
 
-## How to Run
-```bash
-# 1. Clone the repo
-git clone https://github.com/vamsi-06/secure-banking-system
-cd secure-banking-system
-
-# 2. Run directly — no pip installs needed (uses built-in sqlite3)
-python banking_app.py
-```
-
-## Java → Python Mapping
-| Java / JDBC | Python Equivalent |
-|---|---|
-| `DriverManager.getConnection()` | `sqlite3.connect("banking.db")` |
-| `PreparedStatement` | `cursor.execute("WHERE id=?", (val,))` |
-| `commit()` / `rollback()` | `with sqlite3.connect() as conn:` |
-| `ResultSet` | `cursor.fetchone()` / `fetchall()` |
-| `MessageDigest` (SHA-256) | `hashlib.sha256()` |
-
 ## Tech Stack
 - **Language:** Python 3.x
 - **Database:** SQLite3 (built-in)
